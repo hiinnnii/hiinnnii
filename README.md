@@ -61,16 +61,22 @@ IEEE International Conference on Consumer Electronics-Asia (ICCE-Asia), 2026
 
 ### Domestic Conferences
 
-**[D8] 인식 정확도와 표시 방식이 MLLM 기반 로봇 조작 플래너에 미치는 영향 분석**
+**[D9] 인식 정확도와 표시 방식이 MLLM 기반 로봇 조작 플래너에 미치는 영향 분석**
 
 조용재, **박혜인**, 박서현, 사진혁, 서재석, 김준화  
 대한전자공학회 차세대 AI·반도체·ICT 학술대회  
 🏆 Excellent Paper Award
 
-**[D7] YOLO26 Neck에서 LCC-C3k2 적용에 따른 드론 영상 소형 객체 탐지 성능 분석**
+**[D8] YOLO26 Neck에서 LCC-C3k2 적용에 따른 드론 영상 소형 객체 탐지 성능 분석**
 
 사진혁, **박혜인**, 박서현, 조용재, 서재석, 김준화  
 대한전자공학회 차세대 AI·반도체·ICT 학술대회
+
+**[D7] YOLO26 Neck에서 LCC-C3k2 적용에 따른 드론 영상 소형 객체 탐지 성능 분석**
+
+최예람, **박혜인**, 박범준, 왕도휘 (한국전자통신연구원)  
+한국정보과학회 (KCC)
+🏆 Encouragement Award
 
 **[D6] 긴 지시 표현에서의 Grounding DINO 성능 개선을 위한 텍스트 피라미드 기반 Feature Enhancer 구조 분석**
 
